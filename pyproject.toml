@@ -93,7 +93,7 @@ code = [
 # (The legacy [llmlingua] extra was removed in 0.9.x — no live code path used it.
 # Use [ml] for the supported ML compression dependencies.)
 ml = [
-    "torch>=2.0.0",
+    "torch>=2.13.0",
     "transformers>=4.30.0,<6.0",
     # transformers >= 5.x requires huggingface-hub >= 1.5.0,<2.0; pinning
     # the floor here prevents Kompress from silently falling back to
@@ -116,7 +116,7 @@ memory-stack = [
 # Apple-Silicon GPU (MPS) offload for the memory embedder. Opt in at runtime with
 # HEADROOM_EMBEDDER_RUNTIME=pytorch_mps. macOS-only; intentionally excluded from [all].
 pytorch-mps = [
-    "torch>=2.0.0; sys_platform == 'darwin'",
+    "torch>=2.13.0; sys_platform == 'darwin'",
     "sentence-transformers>=2.2.0; sys_platform == 'darwin'",
 ]
 # Semantic relevance scoring with embeddings.
@@ -191,7 +191,7 @@ mcp = [
 voice = [
     "onnxruntime>=1.16.0",
     "transformers>=4.30.0,<6.0",
-    "torch>=2.0.0",
+    "torch>=2.13.0",
 ]
 # Voice training (includes voice deps + training extras)
 voice-train = [
