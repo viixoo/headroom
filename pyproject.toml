@@ -180,7 +180,7 @@ agno = [
 ]
 # AWS Strands Agents SDK integration
 strands = [
-    "strands-agents>=0.1.0",
+    "strands-agents>=1.48.0",
 ]
 # MCP server for Claude Code integration
 mcp = [
